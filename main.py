@@ -6,17 +6,18 @@ The recipe is a satay twist built for the brief's limits: one slice
 of bread, exactly four ordinary pantry ingredients, and steps a
 first-time cook can finish in four minutes. Peanut butter, kecap
 manis and sambal stir into a glossy satay-style sauce; crispy fried
-shallots go on last so they stay crunchy against the hot crumb.
-Sweet, smoky, spicy — a night-market flavour on midnight toast.
+shallots go on last, pressed lightly so they stick, and stay
+crunchy against the hot crumb. Sweet, smoky, spicy — a
+night-market flavour on midnight toast.
 """
 
 from pathlib import Path
 
 ENTRY = """Midnight Satay Toast
 
-One thick slice of bread (sourdough if you have it), plus four pantry staples: 1 tbsp peanut butter, 2 tsp kecap manis (sweet soy sauce), 1 tsp sambal, 1 tbsp crispy fried shallots.
+One thick slice of bread, plus four pantry staples: 1 tbsp peanut butter, 2 tsp kecap manis (sweet soy sauce), 1 tsp sambal, 1 tbsp crispy fried shallots.
 
-Toast the bread until deeply golden and crisp at the edges, about 3 minutes. Stir the peanut butter, kecap manis and sambal together until glossy like satay sauce. Spread thickly over the hot toast so it melts into the crumb, then shower the shallots on top. Wait 30 seconds: the sauce turns shiny, the shallots stay crunchy, and every bite tastes like satay night-market toast — sweet, smoky, spicy, done in four minutes."""
+Toast until deeply golden and crisp at the edges, about 3 minutes. Stir the peanut butter, kecap manis and sambal until glossy like satay sauce. Spread thickly over the hot toast so it melts into the crumb, shower the shallots on top, press lightly so they stick. Wait 30 seconds: the sauce turns shiny, the shallots stay crunchy — sweet, smoky, spicy satay night-market toast, done in four minutes."""
 OUTPUT = Path("/output/entry.txt")
 
 PANTRY = ("peanut butter", "kecap manis", "sambal", "fried shallots")
